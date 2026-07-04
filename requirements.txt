@@ -1,0 +1,9 @@
+# День 23 — RAG + реранкинг/фильтрация
+numpy>=1.26
+python-dotenv>=1.0
+httpx>=0.27
+fastapi>=0.110
+uvicorn[standard]>=0.29
+fastembed>=0.8          # эмбеддинги запроса + cross-encoder реранкер (TextCrossEncoder)
+faiss-cpu>=1.8          # опц.
+# Ollama-эмбеддеры — локальный `ollama serve`, без pip.
